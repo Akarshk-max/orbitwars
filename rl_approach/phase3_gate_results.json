@@ -1,0 +1,278 @@
+{
+  "p3_vs_p2": {
+    "name": "phase3 vs phase2",
+    "W": 20,
+    "L": 4,
+    "T": 0,
+    "seat0": [
+      10,
+      2,
+      0
+    ],
+    "seat1": [
+      10,
+      2,
+      0
+    ]
+  },
+  "p3_pred": {
+    "rush": {
+      "name": "phase3 vs rush",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "turtle": {
+      "name": "phase3 vs turtle",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "floor": {
+      "name": "phase3 vs floor",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "sniper": {
+      "name": "phase3 vs sniper",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "vulture": {
+      "name": "phase3 vs vulture",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "hoarder": {
+      "name": "phase3 vs hoarder",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "comet": {
+      "name": "phase3 vs comet",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "expander": {
+      "name": "phase3 vs expander",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    }
+  },
+  "p2_pred": {
+    "rush": {
+      "name": "phase2 vs rush",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "turtle": {
+      "name": "phase2 vs turtle",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "floor": {
+      "name": "phase2 vs floor",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "sniper": {
+      "name": "phase2 vs sniper",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "vulture": {
+      "name": "phase2 vs vulture",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "hoarder": {
+      "name": "phase2 vs hoarder",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "comet": {
+      "name": "phase2 vs comet",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    },
+    "expander": {
+      "name": "phase2 vs expander",
+      "W": 12,
+      "L": 0,
+      "T": 0,
+      "seat0": [
+        6,
+        0,
+        0
+      ],
+      "seat1": [
+        6,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,2 @@
+{"opp": "iter9", "seed": 10001, "rl_seat": 0, "outcome": "win", "steps": 87, "turns": 87, "first_fire": 5, "n_launches": 17, "ships_sent": 1151, "biggest_send": 225, "biggest_send_turn": 66}
+{"opp": "iter9", "seed": 10002, "rl_seat": 1, "outcome": "win", "steps": 145, "turns": 145, "first_fire": 0, "n_launches": 52, "ships_sent": 2394, "biggest_send": 222, "biggest_send_turn": 106}

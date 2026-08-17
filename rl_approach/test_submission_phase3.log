@@ -1,0 +1,22 @@
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment werewolf failed: No module named 'litellm'
+midgame state: 36 planets, 16 fleets
+model parity: max|target logit diff| 1.40e-05, max|fraction logit diff| 2.25e-06, argmax identical: True
+translate parity: 1 firing rows, max|angle diff| 2.62e-08 rad, ships identical: True
+PARITY OK
+
+2p game 1/6 seat 0: WIN in 141 steps (statuses ['DONE', 'DONE'])
+2p game 2/6 seat 1: WIN in 90 steps (statuses ['DONE', 'DONE'])
+2p game 3/6 seat 0: WIN in 136 steps (statuses ['DONE', 'DONE'])
+2p game 4/6 seat 1: WIN in 119 steps (statuses ['DONE', 'DONE'])
+2p game 5/6 seat 0: WIN in 136 steps (statuses ['DONE', 'DONE'])
+2p game 6/6 seat 1: WIN in 131 steps (statuses ['DONE', 'DONE'])
+
+2P vs iter_9: 6W 0L 0T
+
+4p game 1/2: rewards [-1, -1, -1, 1] statuses ['DONE', 'DONE', 'DONE', 'DONE'] in 499 steps
+4p game 2/2: rewards [-1, 1, -1, -1] statuses ['DONE', 'DONE', 'DONE', 'DONE'] in 499 steps
+
+4P: submission agent ran clean (no ERROR/TIMEOUT status)
+
+ALL SUBMISSION TESTS PASSED

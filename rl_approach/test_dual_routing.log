@@ -1,0 +1,13 @@
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment werewolf failed: No module named 'litellm'
+=== routing detection ===
+  num_agents=2: detected=2 -> routed 2p model | P2P_built=True P4P_built=False | action_rows=0 | OK
+  num_agents=4: detected=4 -> routed 4p model | P2P_built=True P4P_built=True | action_rows=0 | OK
+
+=== clean engine run (file-agent path) ===
+  2p game1 seat0: statuses ['DONE', 'DONE'] rewards [1, -1] (121 steps)
+  2p game2 seat1: statuses ['DONE', 'DONE'] rewards [-1, 1] (110 steps)
+  4p game1: statuses ['DONE', 'DONE', 'DONE', 'DONE'] rewards [1, -1, -1, -1] (237 steps)
+  4p game2: statuses ['DONE', 'DONE', 'DONE', 'DONE'] rewards [1, -1, -1, -1] (180 steps)
+
+DUAL ROUTING TESTS PASSED

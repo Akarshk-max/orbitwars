@@ -1,0 +1,17 @@
+upd 0 | steps 0.0M | sps 0 | ent 3.29 ec 0.0094 | ev -0.16 | kl 0.0125 | 1st/seat [0.00 0.00 0.00 0.00] spread 0.000 | inval 0 | reward -0.000 | opp selfplay
+Traceback (most recent call last):
+  File "C:\Users\Amogh Shukla\downloads\orbit_wars\rl_approach\train_4p.py", line 522, in <module>
+    main()
+    ~~~~^^
+  File "C:\Users\Amogh Shukla\downloads\orbit_wars\rl_approach\train_4p.py", line 490, in main
+    m = {k: float(v) for k, v in m.items()}
+            ~~~~~^^^
+  File "C:\Users\Amogh Shukla\miniconda3\Lib\site-packages\jax\_src\array.py", line 300, in __float__
+    return self._value.__float__()
+           ^^^^^^^^^^^
+  File "C:\Users\Amogh Shukla\miniconda3\Lib\site-packages\jax\_src\profiler.py", line 427, in wrapper
+    return func(*args, **kwargs)
+  File "C:\Users\Amogh Shukla\miniconda3\Lib\site-packages\jax\_src\array.py", line 614, in _value
+    npy_value, did_copy = self._single_device_array_to_np_array_did_copy()
+                          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+jax.errors.JaxRuntimeError: RESOURCE_EXHAUSTED: Out of memory allocating 8393527952 bytes.

@@ -1,0 +1,46 @@
+# ---------------------------------------------------------------- Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+.venv/
+venv/
+
+# ---------------------------------------------------------------- build artifacts
+# Zipped code bundles uploaded to Kaggle as datasets. Every one of these is a
+# snapshot of source that is already tracked in this repo -- pure duplication
+# (~180 MB total).
+*.zip
+
+# ---------------------------------------------------------------- map banks
+# Pre-baked map arrays. REGENERABLE, and map_bank_4p.npz (132 MB) exceeds
+# GitHub's hard 100 MB per-file limit.
+#   python map_bank.py                 -> map_bank.npz / map_bank_eval.npz
+#   python build_bank_4p.py --n 2048   -> map_bank_4p.npz
+*.npz
+
+# ---------------------------------------------------------------- 4p checkpoints
+# The 4-player model was built and parity-validated but NEVER trained: these
+# checkpoints hold 128 environment steps of CPU smoke tests (~220 MB of noise).
+# The 4p architecture itself lives in model_4p.py / features_4p.py / train_4p.py.
+rl_approach/ckpt_4p*.pkl
+rl_approach/smoke*.pkl
+
+# The trained 2-player checkpoints in rl_approach/run_2_outputs/ ARE tracked --
+# they are the actual result of 1.55B environment steps of training.
+
+# ---------------------------------------------------------------- third-party code
+# OTHER COMPETITORS' published agents, kept locally as benchmark opponents and
+# reference material. Not mine to redistribute, and their presence would make it
+# unclear which code in this repo is my own work. The evaluation harnesses that
+# drive them (plite_match_rl.py, plite_match_phase3.py, public_eval.py) ARE
+# tracked; fetch the opponents from their original public Kaggle notebooks to
+# re-run those benchmarks.
+rl_approach/public_notebooks/
+rl_approach/_plite_src/
+rl_approach/eval_pool/
+
+# ---------------------------------------------------------------- scratch
+*.tmp
+.DS_Store
+Thumbs.db

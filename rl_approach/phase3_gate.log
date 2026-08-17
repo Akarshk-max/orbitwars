@@ -1,0 +1,29 @@
+Loading environment open_spiel_env failed: No module named 'pokerkit'
+Loading environment werewolf failed: No module named 'litellm'
+loaded C:\Users\Amogh Shukla\Downloads\orbit_wars\rl_approach\run_2_outputs\run2_phase_3_outputs\ckpt_phase3_004607.pkl: update 4607, 1,202,083,840 env steps
+loaded C:\Users\Amogh Shukla\Downloads\orbit_wars\rl_approach\run_2_outputs\run2_phase_2_outputs\ckpt_phase2.pkl: update 2263, 842,045,440 env steps
+
+=== GATE: phase3 vs phase2 (head-to-head) ===
+  phase3 vs phase2           20W  4L  0T  seat0 [10, 2, 0] seat1 [10, 2, 0]
+
+=== GATE: phase3 vs 8 predators ===
+  phase3 vs rush             12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs turtle           12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs floor            12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs sniper           12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs vulture          12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs hoarder          12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs comet            12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase3 vs expander         12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+
+=== baseline: phase2 vs 8 predators (for delta) ===
+  phase2 vs rush             12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs turtle           12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs floor            12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs sniper           12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs vulture          12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs hoarder          12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs comet            12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+  phase2 vs expander         12W  0L  0T  seat0 [6, 0, 0] seat1 [6, 0, 0]
+
+wrote C:\Users\Amogh Shukla\Downloads\orbit_wars\rl_approach\phase3_gate_results.json

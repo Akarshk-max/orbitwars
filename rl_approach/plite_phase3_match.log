@@ -1,0 +1,49 @@
+loaded C:\Users\Amogh Shukla\Downloads\orbit_wars\rl_approach\run_2_outputs\run2_phase_3_outputs\ckpt_phase3_004607.pkl: update 4607, 1,202,083,840 env steps
+loaded C:\Users\Amogh Shukla\Downloads\orbit_wars\rl_approach\run_2_outputs\run2_phase_2_outputs\ckpt_phase2.pkl: update 2263, 842,045,440 env steps
+  [phase3] g 1 seat0 seed40001: WIN  (182 steps) 17s
+  [phase3] g 2 seat1 seed40002: WIN  (204 steps) 34s
+  [phase3] g 3 seat0 seed40003: WIN  (131 steps) 45s
+  [phase3] g 4 seat1 seed40004: WIN  (80 steps) 50s
+  [phase3] g 5 seat0 seed40005: LOSS (187 steps) 64s
+  [phase3] g 6 seat1 seed40006: WIN  (165 steps) 76s
+  [phase3] g 7 seat0 seed40007: WIN  (230 steps) 93s
+  [phase3] g 8 seat1 seed40008: WIN  (129 steps) 103s
+  [phase3] g 9 seat0 seed40009: WIN  (124 steps) 112s
+  [phase3] g10 seat1 seed40010: WIN  (169 steps) 125s
+  [phase3] g11 seat0 seed40011: WIN  (134 steps) 137s
+  [phase3] g12 seat1 seed40012: WIN  (245 steps) 160s
+  [phase3] g13 seat0 seed40013: WIN  (160 steps) 174s
+  [phase3] g14 seat1 seed40014: WIN  (159 steps) 190s
+  [phase3] g15 seat0 seed40015: WIN  (226 steps) 211s
+  [phase3] g16 seat1 seed40016: WIN  (156 steps) 224s
+  [phase3] g17 seat0 seed40017: WIN  (161 steps) 235s
+  [phase3] g18 seat1 seed40018: WIN  (137 steps) 245s
+  [phase3] g19 seat0 seed40019: WIN  (179 steps) 258s
+  [phase3] g20 seat1 seed40020: WIN  (187 steps) 274s
+=== phase3 vs ProducerLite: 19W 1L 0T  (seat0 [9, 1, 0], seat1 [10, 0, 0]) ===
+
+  [phase2] g 1 seat0 seed40001: WIN  (158 steps) 12s
+  [phase2] g 2 seat1 seed40002: WIN  (139 steps) 23s
+  [phase2] g 3 seat0 seed40003: LOSS (241 steps) 39s
+  [phase2] g 4 seat1 seed40004: WIN  (147 steps) 49s
+  [phase2] g 5 seat0 seed40005: WIN  (246 steps) 69s
+  [phase2] g 6 seat1 seed40006: WIN  (140 steps) 79s
+  [phase2] g 7 seat0 seed40007: LOSS (157 steps) 90s
+  [phase2] g 8 seat1 seed40008: WIN  (191 steps) 107s
+  [phase2] g 9 seat0 seed40009: LOSS (168 steps) 119s
+  [phase2] g10 seat1 seed40010: WIN  (171 steps) 132s
+  [phase2] g11 seat0 seed40011: WIN  (161 steps) 144s
+  [phase2] g12 seat1 seed40012: WIN  (161 steps) 159s
+  [phase2] g13 seat0 seed40013: WIN  (132 steps) 169s
+  [phase2] g14 seat1 seed40014: WIN  (235 steps) 190s
+  [phase2] g15 seat0 seed40015: LOSS (189 steps) 202s
+  [phase2] g16 seat1 seed40016: WIN  (142 steps) 213s
+  [phase2] g17 seat0 seed40017: WIN  (199 steps) 227s
+  [phase2] g18 seat1 seed40018: WIN  (121 steps) 236s
+  [phase2] g19 seat0 seed40019: WIN  (131 steps) 245s
+  [phase2] g20 seat1 seed40020: WIN  (150 steps) 256s
+=== phase2 vs ProducerLite: 16W 4L 0T  (seat0 [6, 4, 0], seat1 [10, 0, 0]) ===
+
+=== SUMMARY vs ProducerLite ===
+  phase3  19W  1L  0T  seat0 [9, 1, 0] seat1 [10, 0, 0]
+  phase2  16W  4L  0T  seat0 [6, 4, 0] seat1 [10, 0, 0]
